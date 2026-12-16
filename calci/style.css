@@ -1,0 +1,52 @@
+body{
+     display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  justify-content: center;
+  min-height: 100vh;      
+  margin: 0;
+  background-color: royalblue;
+  margin-bottom: 100px;
+}
+
+
+#display{
+
+    height: 1.6cm;
+    width: 6.7cm;
+    border-radius: 5px;
+    background-color: blanchedalmond;
+    text-size-adjust: inherit;
+    margin-bottom: 15px;
+    font-size: larger;
+     text-align: right;
+     font-size: x-large;
+     font-weight: bolder;
+     color: black;
+
+}
+
+    #cal{
+    
+      background-color: #2b2b2b;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #3d3d3d;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    
+    }
+ button{
+    height: 50px;
+    width:50px ;
+    border-radius: 10px;
+     background-color: #888a97;
+     font-size: x-large;
+ }
+ 
+ .center-btn {
+  grid-column: 2 / span 2;
+  justify-self: center;
+  width: calc(50% - 5px); 
+}
